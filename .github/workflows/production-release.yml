@@ -21,7 +21,7 @@ jobs:
           git config --global user.name "Github Actions"
           git fetch --all --unshallow
           git checkout heroku 2>/dev/null || git checkout -b heroku
-          git merge main -X theirs --allow-unrelated-histories
+          git merge DIG-786 -X theirs --allow-unrelated-histories
       - name: Set up Python
         uses: actions/setup-python@v4
         with:
